@@ -92,31 +92,7 @@ With `n_clusters=5`, customers were grouped into 5 distinct segments:
 - **Seaborn** — Pair plot for EDA
 - **Scikit-learn** — `KMeans`, `LabelEncoder`
 
----
 
-## ▶️ How to Run
-
-1. **Clone the repository**
-   ```bash
-   git clone https://github.com/your-username/mall-customer-segmentation.git
-   cd mall-customer-segmentation
-   ```
-
-2. **Install dependencies**
-   ```bash
-   pip install pandas numpy matplotlib seaborn scikit-learn
-   ```
-
-3. **Place the dataset**
-
-   Ensure `Mall_Customers.csv` is in the project root directory.
-
-4. **Run the notebook or script**
-   ```bash
-   jupyter notebook Mall_Customer_Segmentation.ipynb
-   ```
-
----
 
 ## 📉 Results
 
